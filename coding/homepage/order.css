@@ -1,0 +1,186 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+/* Navbar Styles */
+.navbar {
+    width: 100%;
+    background-color: #2C5F2D;
+    color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navdiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #A7C957;
+}
+
+.nav-buttons .btn {
+    background-color: #d9534f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.nav-buttons .btn:hover {
+    background-color: #c9302c;
+}
+/* Main Section */
+main {
+    padding: 30px;
+}
+
+/* Orders Section */
+.orders {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.orders h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #007bff;
+    color: white;
+    font-size: 1rem;
+}
+
+table td {
+    font-size: 0.9rem;
+}
+
+table td img {
+    max-width: 100px;
+    max-height: 100px;
+    object-fit: cover;
+}
+
+table td a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+table td a:hover {
+    text-decoration: underline;
+}
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Button Styles */
+button {
+    padding: 8px 15px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+span {
+    color: grey;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .orders h2 {
+        font-size: 1.5rem;
+    }
+
+    table th, table td {
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+
+    table td img {
+        max-width: 80px;
+        max-height: 80px;
+    }
+}
